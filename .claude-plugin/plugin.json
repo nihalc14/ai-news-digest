@@ -1,0 +1,9 @@
+{
+  "name": "ai-news-digest",
+  "version": "0.1.0",
+  "description": "Summarize newsletters from a Gmail label into a live sidebar digest and a scheduled email draft delivered every 2 days.",
+  "author": {
+    "name": "Nihal"
+  },
+  "keywords": ["gmail", "newsletter", "digest", "ai", "news", "summary"]
+}
